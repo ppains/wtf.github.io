@@ -1,0 +1,175 @@
+{
+  "users": [
+    {
+      "id": "u_owner",
+      "username": "lile",
+      "password": "90190",
+      "role": "Owner",
+      "isAdmin": true,
+      "trust": 100,
+      "bio": "Şehrin kurucusu ve baş yöneticisi.",
+      "banned": false,
+      "warnings": [],
+      "records": [],
+      "cases": [],
+      "votedElectionId": "e_1",
+      "createdAt": 1783060219056
+    },
+    {
+      "id": "u_demo1",
+      "username": "kaan",
+      "password": "1234",
+      "role": "MVP",
+      "isAdmin": false,
+      "trust": 82,
+      "bio": "Uzun süredir şehirde yaşayan güvenilir bir vatandaş.",
+      "banned": false,
+      "warnings": [],
+      "records": [
+        {
+          "id": "rec_mr4k0m9c9ijdnc",
+          "title": "Hız ihlali",
+          "note": "Merkez cadde",
+          "date": 1782973819056
+        }
+      ],
+      "cases": [],
+      "votedElectionId": null,
+      "createdAt": 1782460219056
+    },
+    {
+      "id": "u_demo2",
+      "username": "elif",
+      "password": "1234",
+      "role": "VIP",
+      "isAdmin": false,
+      "trust": 64,
+      "bio": "Yeni taşınan girişimci.",
+      "banned": false,
+      "warnings": [
+        {
+          "id": "w_mr4k0m9chhbvey",
+          "reason": "Uyarı: spam",
+          "date": 1782860219056
+        }
+      ],
+      "records": [],
+      "cases": [
+        {
+          "id": "case_mr4k0m9cpa1o5e",
+          "title": "Kira anlaşmazlığı",
+          "status": "Görülüyor",
+          "date": 1782960219056
+        }
+      ],
+      "votedElectionId": null,
+      "createdAt": 1782760219056
+    },
+    {
+      "id": "u_mr4k1lt3xl59ub",
+      "username": "mavi_kartal",
+      "password": "DX9AGM",
+      "role": "Vatandaş",
+      "isAdmin": false,
+      "trust": 50,
+      "bio": "Yeni vatandaş.",
+      "banned": false,
+      "warnings": [],
+      "records": [],
+      "cases": [],
+      "votedElectionId": null,
+      "createdAt": 1783060265127
+    },
+    {
+      "id": "u_mr4k208xuq6ob0",
+      "username": "deniz_yildiz",
+      "password": "CHD2EG",
+      "role": "Vatandaş",
+      "isAdmin": false,
+      "trust": 50,
+      "bio": "Yeni vatandaş.",
+      "banned": false,
+      "warnings": [],
+      "records": [],
+      "cases": [],
+      "votedElectionId": null,
+      "createdAt": 1783060283841
+    },
+    {
+      "id": "u_mr4lxjyr53ytdy",
+      "username": "asa",
+      "password": "2TZEYE",
+      "role": "Owner",
+      "isAdmin": false,
+      "trust": 50,
+      "bio": "Yeni vatandaş.",
+      "banned": false,
+      "warnings": [],
+      "records": [
+        {
+          "id": "rec_mr4lxvquko90mt",
+          "title": "gang ban",
+          "note": "",
+          "date": 1783063450614
+        }
+      ],
+      "cases": [],
+      "votedElectionId": null,
+      "createdAt": 1783063435347
+    },
+    {
+      "id": "u_mr4m5mdirib9bc",
+      "username": "lil",
+      "password": "FQDE88",
+      "role": "Vatandaş",
+      "isAdmin": false,
+      "trust": 50,
+      "bio": "Yeni vatandaş.",
+      "banned": false,
+      "warnings": [],
+      "records": [],
+      "cases": [],
+      "votedElectionId": "e_mr4m6yj45syvds",
+      "createdAt": 1783063811718
+    }
+  ],
+  "elections": [
+    {
+      "id": "e_mr4m6yj45syvds",
+      "title": "cumgut",
+      "active": true,
+      "endsAt": 1783323074128,
+      "parties": [
+        {
+          "id": "p_mr4m7695oe8inj",
+          "name": "enes",
+          "color": "#38bdf8",
+          "logo": "🏳️",
+          "votes": 1
+        },
+        {
+          "id": "p_mr4m7biqgefrf5",
+          "name": "emre",
+          "color": "#a78bfa",
+          "logo": "🏳️",
+          "votes": 0
+        }
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "id": "t_1",
+      "type": "complaint",
+      "title": "Gürültü şikayeti",
+      "by": "u_demo2",
+      "target": "kaan",
+      "detail": "Gece geç saatlerde yüksek ses.",
+      "evidence": "",
+      "status": "rejected",
+      "createdAt": 1783010219056
+    }
+  ],
+  "messages": [],
+  "notifications": []
+}
